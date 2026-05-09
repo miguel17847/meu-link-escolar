@@ -1,0 +1,25 @@
+print("seu estumail para o site escolar")
+print("seu estumail e miguelgomes@estumail.com")
+msg = input("qual seu estumail aluno:")
+if msg == "miguelgomes@estumail.com":
+    print(f"o estumail {msg} e compativel")
+else:
+    print(f"o {msg} estumail nao e compativel")
+#escola review parte um
+print("escola municipal francisco pereira mattos")
+#parte dois amigos
+amigos = "amigos: lorenzo, enzo b, any valentina, ana, davi"
+print(amigos)
+#parte tres inimigos
+inimigos = "inimigos: guilherme, joyce, enzo s, antony, vitoria, any gordinha"
+print(inimigos)
+#parte quatro quem gosto
+print("menina que gosto: lorena")
+#parte cinco provas
+print("vai cair na prova: indiginas mudanças rios animais jesus dia das maes")
+#brigas da escola
+print("briga de hoje: vitoria levou uma queda tao feia que ela chorou a aula toda")
+print("vitima: vitoria")
+print("culpado: dayvison")
+#fofocas da sala
+print("any gosta de dayvison")
